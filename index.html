@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Art Studio — Pottery, Painting, Photography</title>
+  <meta name="description" content="Local Art Studio offering pottery, painting, and photography workshops. Learn, create, and connect.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="style.css" as="style">
+  <link rel="preload" as="image" href="assets/preloader-bg.jpg">
+  <link rel="preload" as="image" href="assets/hero-bg.jpg">
+  <link rel="preload" as="image" href="assets/contact-bg.jpg">
+
+
+
+</head>
+<body class="preloading">
+  <!-- Preloader -->
+  <div id="preloader" aria-live="polite" aria-busy="true">
+    <div class="pre-inner">
+      <div class="pre-name">MOON Art Studio</div>
+      <div class="pre-count"><span id="pre-count">1</span>%</div>
+      <div class="pre-bar" aria-hidden="true"><span id="pre-bar"></span></div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header id="top" class="site-header" role="banner" aria-label="Main">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Local Art Studio home">MOON Art Studio</a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" role="navigation" aria-label="Primary">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#classes">Classes</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero section">
+      <div class="container hero-inner">
+        <h1 class="reveal">Create. Learn. Belong.</h1>
+        <p class="lead reveal delay-1">Pottery, painting, and photography workshops designed for curious beginners and passionate makers.</p>
+        <div class="cta-row reveal delay-2">
+          <a class="btn primary" href="#classes">Explore Classes</a>
+          <a class="btn ghost" href="#contact">Sign Up</a>
+        </div>
+      </div>
+      <div class="hero-placeholder" aria-hidden="true"></div>
+    </section>
+
+    <!-- CLASSES -->
+    <section id="classes" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="reveal">Workshops</h2>
+          <p class="muted reveal delay-1">Three focused paths. Small groups. Friendly instructors. Practical projects.</p>
+        </div>
+
+        <div class="grid cards">
+          <article class="card reveal">
+              <div class="media">
+                  <img src="assets/pottery.jpg" alt="Pottery workshop wheel throwing" />
+              </div>
+
+            <div class="card-body">
+              <h3>Pottery</h3>
+              <p>Learn wheel-throwing and hand-building basics. Center clay, pull walls, trim foot rings, and glaze with confidence. Leave with two finished pieces.</p>
+              <ul class="bullets">
+                <li>4 weeks, 2 hours per session</li>
+                <li>Tools and clay included</li>
+                <li>Firing and glazing covered</li>
+              </ul>
+              <a class="btn small" href="#contact">Learn more</a>
+            </div>
+          </article>
+
+          <article class="card reveal delay-1">
+            <div class="media">
+                  <img src="assets/painting.jpg" alt="painting art" />
+              </div>
+            <div class="card-body">
+              <h3>Painting</h3>
+              <p>Build a strong foundation in composition, color mixing, and brush control. Work from simple studies to a finished canvas piece.</p>
+              <ul class="bullets">
+                <li>Acrylic or watercolor options</li>
+                <li>All materials provided</li>
+                <li>Beginner friendly</li>
+              </ul>
+              <a class="btn small" href="#contact">Learn more</a>
+            </div>
+          </article>
+
+          <article class="card reveal delay-2">
+           <div class="media">
+                  <img src="assets/Photography.jpg" alt="Photography art" />
+              </div>
+            <div class="card-body">
+              <h3>Photography</h3>
+              <p>Master exposure, focus, and framing. Practice natural light portraits and still-life scenes. Edit with a clean, consistent look.</p>
+              <ul class="bullets">
+                <li>Bring DSLR or phone</li>
+                <li>Shoot indoors and outdoors</li>
+                <li>Intro to editing workflow</li>
+              </ul>
+              <a class="btn small" href="#contact">Learn more</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="reveal">Gallery</h2>
+          <p class="muted reveal delay-1">Student work highlights. </p>
+        </div>
+
+        <div class="grid gallery">
+  <figure class="tile reveal">
+    <img src="assets/gallery1.jpg" alt="Pottery class students creating bowls on wheels" />
+  </figure>
+  <figure class="tile reveal delay-1">
+    <img src="assets/gallery2.jpeg" alt="Painting workshop with bright color palettes" />
+  </figure>
+  <figure class="tile reveal delay-2">
+    <img src="assets/gallery3.jpeg" alt="Photography class working with lighting setup" />
+  </figure>
+  <figure class="tile reveal">
+    <img src="gallery4.jpg" alt="Finished ceramic vases on display" />
+  </figure>
+  <figure class="tile reveal delay-1">
+    <img src="assets/gallery5.jpg" alt="Acrylic painting in progress" />
+  </figure>
+  <figure class="tile reveal delay-2">
+    <img src="assets/gallery6.jpg" alt="Students capturing still-life photos" />
+  </figure>
+</div>
+
+       
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="reveal">Sign Up</h2>
+          <p class="muted reveal delay-1">Tell us what you want to learn. We’ll send dates and availability.</p>
+        </div>
+
+        <form class="form reveal" aria-labelledby="contactFormHeading">
+          <h3 id="contactFormHeading" class="sr-only">Workshop sign-up</h3>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Your full name" required>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-row">
+            <label for="interest">Interest</label>
+            <select id="interest" name="interest">
+              <option>Pottery</option>
+              <option>Painting</option>
+              <option>Photography</option>
+              <option>General Question</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your goals or questions"></textarea>
+          </div>
+          <div class="cta-row">
+            <button class="btn primary" type="submit">Request Info</button>
+          </div>
+          <p class="form-note">Demo form only. Connect to a service or email handler for production.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Local Art Studio. All rights reserved.</p>
+    
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
