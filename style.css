@@ -259,8 +259,8 @@ body.preloading{overflow:hidden}
 #contact{
   position: relative;
   background:
-    linear-gradient(180deg, rgba(0,0,0,.78), rgba(0,0,0,.95)),
-    radial-gradient(60% 40% at 50% 20%, rgba(255,77,154,.15), transparent 70%),
+        linear-gradient(180deg, rgba(0,0,0,.6), rgba(0,0,0,.9)), 
+    radial-gradient(60% 40% at 50% 20%, rgba(255,77,154,.12), transparent 70%),
     url("assets/contact-bg.jpg") center/cover no-repeat;
   color:#fff;
   overflow:hidden;
@@ -290,5 +290,5 @@ body.preloading{overflow:hidden}
   box-shadow: 0 8px 24px rgba(0,0,0,.45);
 }
 
-/* Optional: make ALL sections respect the sticky header on anchor jump */
+
 .section{ scroll-margin-top: 90px; }
